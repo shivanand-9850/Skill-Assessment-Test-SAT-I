@@ -1,0 +1,12 @@
+{
+  "name": "hotel-price-scraper",
+  "version": "1.0.0",
+  "description": "Hotel price comparison scraper using Playwright",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}
